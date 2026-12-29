@@ -122,6 +122,17 @@ class jk_acf_field_address_lookup extends \acf_field {
 				]
 			)
 		);
+
+		acf_render_field_setting(
+			$field,
+			array(
+				'label'			=> __('Allow Null', 'jk-address-lookup-for-acf'),
+				'instructions'	=> __('Allow the selected address to be cleared.', 'jk-address-lookup-for-acf'),
+				'type'			=> 'true_false',
+				'name'			=> 'allow_null',
+				'ui'			=> 1,
+			)
+		);
 	}
 
 	/**
